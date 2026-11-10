@@ -1,6 +1,9 @@
 """Catalog service: item lookup for the orders service."""
 from __future__ import annotations
 
+import utils.http_session
+import utils.transport
+import utils.session
 import os
 from typing import Dict
 
